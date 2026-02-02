@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi 👋, I'm Anupam Krishna S S
 
-<!--
-**Anupam-devx/Anupam-devx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Full Stack Developer Intern (Trainee)
 
-Here are some ideas to get you started:
+- 🌱 Currently learning **Python Full Stack Development**
+- 💻 Working with **Django, REST APIs, HTML, CSS, JavaScript**
+- 🛠 Training + hands-on project work at **CodeWild Tech**
+- 🎯 Goal: Become a job-ready **Full Stack Developer**
+- 📍 Trivandrum, Kerala
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tech Stack
+- **Languages:** Python, JavaScript
+- **Backend:** Django, Django REST Framework
+- **Frontend:** HTML5, CSS3
+- **Database:** MySQL / PostgreSQL
+- **Tools:** Git, GitHub, VS Code
+
+### 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/anupam-krishna-s-s
+
+
